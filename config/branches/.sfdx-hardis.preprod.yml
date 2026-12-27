@@ -1,3 +1,5 @@
 mergeTargets:
   - main
 releaseVersioning: true
+targetUsername: test-ne73lnur1pim@example.com
+instanceUrl: https://velocity-inspiration-6413-dev-ed.scratch.my.salesforce.com
