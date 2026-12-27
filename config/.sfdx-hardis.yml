@@ -1,0 +1,3 @@
+projectName: sfdx-hardis-rv-e2e-default
+developmentBranch: integration
+testLevel: NoTestRun

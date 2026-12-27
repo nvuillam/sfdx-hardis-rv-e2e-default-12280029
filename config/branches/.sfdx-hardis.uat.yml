@@ -1,0 +1,3 @@
+mergeTargets:
+  - preprod
+releaseVersioning: true
