@@ -1,5 +1,5 @@
 public with sharing class RVHotfix {
-    // HOTFIX: none
+    // HOTFIX: a06
     public static String level() {
         return 'base';
     }
